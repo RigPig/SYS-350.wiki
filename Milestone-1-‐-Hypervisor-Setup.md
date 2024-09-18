@@ -17,6 +17,7 @@
 ![image](https://github.com/user-attachments/assets/40cfb95d-4bca-41f2-b038-400676d42f0e)
 
 - Created a folder to hold all the VMs 
+
 ![image](https://github.com/user-attachments/assets/d804bcfc-2cb4-4e23-980a-92268b8f288c)
 
 
