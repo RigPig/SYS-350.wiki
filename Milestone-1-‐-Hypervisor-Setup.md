@@ -5,3 +5,4 @@
 ![image](https://github.com/user-attachments/assets/f40025ad-8932-4283-9d9f-45d52a34e33e)
 
 # 2: Setting up ESXi
+1. Usi
