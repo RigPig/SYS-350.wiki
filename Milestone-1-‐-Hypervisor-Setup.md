@@ -37,4 +37,9 @@
 
 [tech journal from SYS-255 on pfSense](https://github.com/RigPig/SYS-255-Tech-Journal/wiki/Virtual-Firewall-and-Windows-10-Configuration)
 
+- Created the management VM (Xubuntu) and tested communication through the pfSense firewall to ensure connectivity to external networks
+
+![image](https://github.com/user-attachments/assets/bac1b541-b4ef-4b77-b92e-a92dce11b949)
+
+
 
