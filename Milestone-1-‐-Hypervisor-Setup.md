@@ -35,4 +35,6 @@
 - Set the pfSense WAN and LAN network assignments. 
 ![image](https://github.com/user-attachments/assets/c5c84b44-a12b-4f3d-8dae-a4db26f1c3b6)
 
+[tech journal from SYS-255](https://github.com/RigPig/SYS-255-Tech-Journal/wiki/Virtual-Firewall-and-Windows-10-Configuration)
+
 
