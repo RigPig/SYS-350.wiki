@@ -20,5 +20,11 @@
 
 ![image](https://github.com/user-attachments/assets/d804bcfc-2cb4-4e23-980a-92268b8f288c)
 
+- Created a virtual switch for the internal LAN
+
+![image](https://github.com/user-attachments/assets/0f92db4d-8a44-453e-a7c3-93993189a92c)
+ 
+- Configured a port group and assigned it to the virtual switch
+
 
 
