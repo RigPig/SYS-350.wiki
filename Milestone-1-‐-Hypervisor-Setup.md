@@ -28,5 +28,8 @@
 
 # 4:  pfSense Firewall and Management VM
 
+- Uploaded the pfSense ISO file from the X: cyber drive to my datastore
+
+![image](https://github.com/user-attachments/assets/7f69103f-eeba-47e2-9091-8fd7b0c01301)
 
 
