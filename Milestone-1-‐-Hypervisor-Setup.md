@@ -5,5 +5,11 @@
 ![image](https://github.com/user-attachments/assets/f40025ad-8932-4283-9d9f-45d52a34e33e)
 
 # 2: Setting up ESXi
- Using the creds emailed to me, signed into the supermicro management console
+- Using the creds emailed to me, signed into the supermicro management console
 ![image](https://github.com/user-attachments/assets/8e5f5cc3-d0a9-41fe-b9c8-ecc864e29040)
+- Set an IP, subnet, gateway, DNS and hostname for the ESXi host
+![image](https://github.com/user-attachments/assets/c75c3e89-125f-4158-b6a0-5201543f3e81)
+- I can now log into the hypervisor 
+![image](https://github.com/user-attachments/assets/325f8b30-812f-4d8c-bc64-58b7866b7402)
+
+
