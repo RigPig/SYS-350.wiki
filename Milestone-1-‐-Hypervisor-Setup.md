@@ -16,8 +16,6 @@
 - Through the vsphere hypervisor web interface, I renamed the primary datastore 
 ![image](https://github.com/user-attachments/assets/40cfb95d-4bca-41f2-b038-400676d42f0e)
 
-# 4:  pfSense Firewall and Management VM
-
 - Created a folder to hold all the VMs 
 
 ![image](https://github.com/user-attachments/assets/d804bcfc-2cb4-4e23-980a-92268b8f288c)
@@ -27,6 +25,8 @@
 ![image](https://github.com/user-attachments/assets/0f92db4d-8a44-453e-a7c3-93993189a92c)
  
 - Configured a port group and assigned it to the virtual switch
+
+# 4:  pfSense Firewall and Management VM
 
 
 
