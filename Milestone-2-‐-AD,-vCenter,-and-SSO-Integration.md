@@ -48,3 +48,17 @@ On my windows server, updated the NTP server with command:
 
 ![image](https://github.com/user-attachments/assets/e3c8e981-5347-4134-95d5-68ec7777fc38)
 
+***
+# Reflection
+
+This milestone provides me with critical insights for IT admin and virtualization engineer roles. Working with AD, vCenter, and SSO integration are critical for managing an enterprise environment. Creating and managing a system for centralized management is essential for large organizations with many users that need different levels of access to different resources. 
+
+Using scripts to automate setup tasks gives me ideas of best practices for scalability and management. 
+
+My knowledge of creating a domain controller, DNS records, and AD users were reinforced 
+
+NTP synchronization wasn't something I had thought about as deeply before. A consistent system time across all my infrastructure is critical for authentication, logging, and troubleshooting.
+
+The use of sysprep and creating base snapshots introduced me to practices for coning and re-deploying systems quickly.
+
+
