@@ -30,6 +30,16 @@ Following the [video guide](https://drive.google.com/file/d/1IjURvaxPwUdoBzInhBU
 
 * Mount VCSA ISO to CD/ROM 
 * Run through the installer and sign into the management console with admin account
+* /lin64 for installation
+* Created a SYS-350 datacenter and added my ESXi host 
+
+***
+# SSO Integration
+* I need to integrate vCenter with my Active Directory for Single Sign-On
+* In vCenter administration under configuration, add my kevin.local domain as an identity source 
+* add my domain admin to the vcenter admin group 
+![image](https://github.com/user-attachments/assets/c379f001-ae2a-4be2-bc01-97d18c0fced2)
+![image](https://github.com/user-attachments/assets/362adf8a-025a-4d20-a100-0d2b25cc1dd6)
 
 
 
