@@ -26,7 +26,7 @@ Next i configured static network settings
 
 ***
 # Vcenter Install
-Following the [video guide](https://drive.google.com/file/d/1IjURvaxPwUdoBzInhBUXNPHzI1FZfX9q/view)
+Following the [video guide](https://drive.google.com/file/d/1IjURvaxPwUdoBzInhBUXNPHzI1FZfX9q/view) on installing and updating vcenter 
 
 
 
