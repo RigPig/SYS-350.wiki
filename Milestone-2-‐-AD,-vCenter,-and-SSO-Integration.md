@@ -1,8 +1,8 @@
 # Overview
-Configure ADDS on Server 2019 and configure DNS records
-Install Vmware Vcenter 8.0 and configure its basic settings
-Integrate Vcenter with ADDS for Single Sign-On
-Reflection 
+* Configure ADDS on Server 2019 and configure DNS records
+* Install Vmware Vcenter 8.0 and configure its basic settings
+* Integrate Vcenter with ADDS for Single Sign-On
+* Reflection 
 
 
 
