@@ -18,6 +18,10 @@ During initial setup, I ran a script that:
 * Overall automating tasks for SSH management and prepares the system for deployment via sysprep
 ![image](https://github.com/user-attachments/assets/febd054f-34fe-404f-bd98-a85b25270596)
 
+Next i configured static network settings
+
+![image](https://github.com/user-attachments/assets/cccf1362-94f4-4351-a14b-4075f93b71ec)
+(DNS originally same as gateway, but changed once I finished server setup)
 
 ![image](https://github.com/user-attachments/assets/d8b8adef-fa5e-49c3-b931-48526497b874)
 
