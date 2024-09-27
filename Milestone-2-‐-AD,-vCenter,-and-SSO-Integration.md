@@ -28,6 +28,9 @@ Next i configured static network settings
 # Vcenter Install
 Following the [video guide](https://drive.google.com/file/d/1IjURvaxPwUdoBzInhBUXNPHzI1FZfX9q/view) on installing and updating vcenter 
 
+* Mount VCSA ISO to CD/ROM 
+* Run through the installer and sign into the management console with admin account
+
 
 
 ![image](https://github.com/user-attachments/assets/d8b8adef-fa5e-49c3-b931-48526497b874)
