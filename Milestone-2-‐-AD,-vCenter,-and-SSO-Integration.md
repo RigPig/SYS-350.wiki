@@ -8,6 +8,14 @@
 ## ADDS and DNS
 My [SYS-255](https://github.com/RigPig/SYS-255-Tech-Journal/wiki/DNS---ADDS-Role) journal entry on configuring ADDS and DNS on windows server for any brushing up I need to do.
 
+The difference here lies in the infrastructure - I accessed the server VM from the datastore on my hypervisor
+
+During initial setup, I ran a script that: 
+* Installs and configures OpenSSH 
+* Configures powershell for SSH use
+* prompt the user to create a local account named deployer and adds it to the local admin group 
+* download Unattend.xml for sysprep 
+* Overall automating tasks for SSH management and prepares the system for deployment via sysprep
 
 ![image](https://github.com/user-attachments/assets/d8b8adef-fa5e-49c3-b931-48526497b874)
 
