@@ -16,6 +16,8 @@ During initial setup, I ran a script that:
 * prompt the user to create a local account named deployer and adds it to the local admin group 
 * download Unattend.xml for sysprep 
 * Overall automating tasks for SSH management and prepares the system for deployment via sysprep
+![image](https://github.com/user-attachments/assets/febd054f-34fe-404f-bd98-a85b25270596)
+
 
 ![image](https://github.com/user-attachments/assets/d8b8adef-fa5e-49c3-b931-48526497b874)
 
