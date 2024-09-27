@@ -6,7 +6,7 @@
 
 ***
 ## ADDS and DNS
-[dd](https://github.com/RigPig/SYS-255-Tech-Journal/wiki/DNS---ADDS-Role)
+My [SYS-255](https://github.com/RigPig/SYS-255-Tech-Journal/wiki/DNS---ADDS-Role) journal entry on configuring ADDS and DNS on windows server for any brushing up I need to do.
 
 
 ![image](https://github.com/user-attachments/assets/d8b8adef-fa5e-49c3-b931-48526497b874)
