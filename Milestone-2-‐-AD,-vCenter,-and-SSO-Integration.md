@@ -21,6 +21,7 @@ During initial setup, I ran a script that:
 Next i configured static network settings
 
 ![image](https://github.com/user-attachments/assets/cccf1362-94f4-4351-a14b-4075f93b71ec)
+
 (DNS originally same as gateway, but changed once I finished server setup)
 
 ![image](https://github.com/user-attachments/assets/d8b8adef-fa5e-49c3-b931-48526497b874)
