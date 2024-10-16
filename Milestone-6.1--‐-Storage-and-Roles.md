@@ -1,6 +1,7 @@
 # Overview
 - Configure NFS File Share on Host
 - Configure and understand access control through vcenter groups, domain objects, and folders
+- Reflect, Understand
 ***
 I am creating a new Datastore
 - 192.168.3.190, Type 4.1, /var/nfs/share, no kerberos 
