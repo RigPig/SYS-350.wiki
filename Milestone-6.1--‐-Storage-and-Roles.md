@@ -16,3 +16,6 @@ Lets summarize this access control example I am doing
 - Added a permission to the alice folder:
 ![image](https://github.com/user-attachments/assets/5d381373-4b2f-49bc-b3b7-5cb3728f777b)
 The specified group can can perform tasks related to the VMs in the folder
+
+- I created a role in vcenter to disable power use of VMs. I can assign permissions to specific users/groups to have this role.
+![image](https://github.com/user-attachments/assets/87788cab-4ae8-41a6-987d-bf897fb64916)
