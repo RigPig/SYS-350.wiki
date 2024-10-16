@@ -15,4 +15,4 @@ Lets summarize this access control example I am doing
 - Created folders in vcenter for them
 - Added a permission to the alice folder:
 ![image](https://github.com/user-attachments/assets/5d381373-4b2f-49bc-b3b7-5cb3728f777b)
-The specified group can can perform tasks related to the configuration and operation of VMs, but they do not have permissions to alter the host or vCenter configurations.
+The specified group can can perform tasks related to the VMs in the folder
