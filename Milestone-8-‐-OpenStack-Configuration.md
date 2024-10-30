@@ -1,7 +1,7 @@
 # Overview
 - Install and configure xubuntu ISO on server
 - Install OpenStack
-- Reflect, Understand
+
 ***
 **Rufus** to put xubuntu on my USB, plug my USB into my super
 ![{4AAED902-3133-4A19-AC49-EDBC22D0A4CD}](https://github.com/user-attachments/assets/00bc6f1c-844b-4450-8aec-4ea18ff3fa4a)
@@ -23,3 +23,7 @@ This command will install MicroStack from the beta channel
 MicroStack needs to be initialized, so that networks and databases get configured. To do this, run:
 
 `sudo microstack init --auto --control`
+
+`sudo snap get microstack config.credentials.keystone-password`Gives me the admin password to use on the dashboard
+
+`microstack launch cirros --name test` <- I launched a test VM from the CirrOS image present.
