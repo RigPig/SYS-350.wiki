@@ -19,3 +19,7 @@ Setup chrome remote desktop with simple [commands](https://remotedesktop.google.
 This command will install MicroStack from the beta channel
 
 `sudo snap install microstack --devmode --beta` 
+
+MicroStack needs to be initialized, so that networks and databases get configured. To do this, run:
+
+`sudo microstack init --auto --control`
