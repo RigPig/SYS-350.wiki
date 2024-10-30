@@ -11,4 +11,6 @@ Via iKVM, wipe my server
 
 ... and install xubuntu
 ![{A3834948-2202-4D54-AD1A-6CC2CA620FBB}](https://github.com/user-attachments/assets/922e0542-9543-4efa-b905-3baf28cd5ad8)
+
+Setup chrome remote desktop with simple ![commands](https://remotedesktop.google.com/headless)
 ![{BD0C358E-C4AE-4F49-944D-1C93A2ED3205}](https://github.com/user-attachments/assets/18717420-55e7-4c29-84e0-efa61dbc5b2b)
