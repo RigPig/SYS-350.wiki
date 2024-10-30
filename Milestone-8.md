@@ -17,4 +17,5 @@ Setup chrome remote desktop with simple [commands](https://remotedesktop.google.
 
 # OpenStack
 This command will install MicroStack from the beta channel
+
 `sudo snap install microstack --devmode --beta` 
