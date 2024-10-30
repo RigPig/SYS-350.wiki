@@ -2,7 +2,8 @@
 - Install and configure xubuntu ISO on server
 - Install OpenStack
 - Reflect, Understand
-
+***
+**Rufus** to put xubuntu on my USB, plug my USB into my super
 ![{4AAED902-3133-4A19-AC49-EDBC22D0A4CD}](https://github.com/user-attachments/assets/00bc6f1c-844b-4450-8aec-4ea18ff3fa4a)
 
 ![{6C6A18D1-5B71-4456-A3BB-CED866A6260B}](https://github.com/user-attachments/assets/521ce01b-fd51-4824-a389-a3d7cce8a7b3)
