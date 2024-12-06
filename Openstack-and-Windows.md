@@ -5,3 +5,9 @@ I have Openstack configured and usable on my physical server in the Freeman lab.
 edit sysctl.conf 
 `net.ipv4.ip_forward = 1`
 ## KVM
+- KVM is needed to create and manage VMs like the Windows Server Image I implemented into microstack
+
+`sudo apt install qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils virtinst virt-manager`
+`sudo systemctl is-active libvirtd`
+
+`sudo virt-manager`
