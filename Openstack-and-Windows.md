@@ -39,4 +39,14 @@ edit sysctl.conf
 
 `microstack.openstack --insecure floating ip create external
 `
+-Ensured security group rules allowed RDP, SSH, and ICMP traffic.
 
+## Launching the windows instance
+- With all the created configurations needed for the image to launch an instance, launch the server VM!
+
+`microstack.openstack --insecure server create \
+    --flavor mediumbigsys350 \
+    --image winsrv2019 \
+    --network sys350 \
+    --key-name sys350 \
+    sys350-server19instance`
