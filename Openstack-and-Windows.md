@@ -16,3 +16,19 @@ edit sysctl.conf
 
 `sudo virt-manager` -> KVM Virtual Machine Manager 
 ![image](https://github.com/user-attachments/assets/3b1f23f5-8423-4a8b-95d0-c620d85fc550)
+
+## Image Creation
+- Created a Windows Server 2019 VM through KVM, Installed CloudBase-Init and VirtIO tools, sysprepped the server image, and exported it as a qcow2 file.
+ - VirtIO and CloudBase-Init allows the image to be compatible with openstack
+![image](https://github.com/user-attachments/assets/a56f6a2b-f438-4f3a-bdcb-2774e249ee1b)
+![image](https://github.com/user-attachments/assets/a4699ab3-4125-428a-a5e2-1a82f7b439af)
+![image](https://github.com/user-attachments/assets/1d9b5aa6-3d0e-4ed8-a3c2-c687136b29d8)
+## Image -> Microstack
+- Uploaded the prepared qcow2 image to OpenStack using the CLI:
+`microstack.openstack --insecure image create \
+    --disk-format qcow2 \
+    --container-format bare \
+    --file ~/Desktop/win2019.qcow2 \
+    --public winsrv2019
+`
+`microstack.openstack --insecure image list` to verify its activation
