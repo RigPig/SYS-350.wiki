@@ -50,3 +50,6 @@ edit sysctl.conf
     --network sys350 \
     --key-name sys350 \
     sys350-server19instance`
+
+## Compare to vSphere 
+**I'm just going to state I love vSphere so much more. It feels like it simplifed the processes of configuring VMs with really nice templates and GUI, and the network integration was easier to setup. OpenStack was fun to work with and I learned invaluable skills that I will never forget, but its manual configuration was a pain. I didn't actually mind its manual configuration alone per se, but the manual configuration of using openstack, a linux based virtualization technology, to host windows VMs, through manual configuration, is a pain.**
