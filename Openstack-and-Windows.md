@@ -14,4 +14,5 @@ edit sysctl.conf
 
 `sudo systemctl is-active libvirtd`
 
-`sudo virt-manager`
+`sudo virt-manager` -> KVM Virtual Machine Manager 
+![image](https://github.com/user-attachments/assets/3b1f23f5-8423-4a8b-95d0-c620d85fc550)
