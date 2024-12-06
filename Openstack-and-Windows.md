@@ -33,3 +33,10 @@ edit sysctl.conf
     --public winsrv2019
 `
 `microstack.openstack --insecure image list` to verify its activation
+## Networking
+- Created virtual networks, routers, floating IPs and security groups so the Windows Server VM can function properly
+- Subnet range of 10.20.30.0/24
+
+`microstack.openstack --insecure floating ip create external
+`
+
