@@ -24,6 +24,7 @@ edit sysctl.conf
 ![image](https://github.com/user-attachments/assets/a4699ab3-4125-428a-a5e2-1a82f7b439af)
 ![image](https://github.com/user-attachments/assets/1d9b5aa6-3d0e-4ed8-a3c2-c687136b29d8)
 ## Image -> Microstack
+
 - Uploaded the prepared qcow2 image to OpenStack using the CLI:
 `microstack.openstack --insecure image create \
     --disk-format qcow2 \
