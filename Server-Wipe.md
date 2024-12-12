@@ -12,3 +12,5 @@ Bootable drive -> Gparted ISO
 ![image](https://github.com/user-attachments/assets/408fd391-1dfd-40ba-ad59-6e083c67bf7c)
 - delete all the formatted storage on both server stores
 
+- Delete that shii
+![image](https://github.com/user-attachments/assets/59520b7b-b755-471d-954d-9cd4437f7179)
